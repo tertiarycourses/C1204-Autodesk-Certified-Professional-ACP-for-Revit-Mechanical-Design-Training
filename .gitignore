@@ -1,0 +1,12 @@
+.DS_Store
+.env
+courseware/.env
+reference/
+assessment/
+tmp/
+.claude/
+courseware/assets/
+courseware/build/
+courseware/slide_map.json
+**/__pycache__/
+*.pyc
