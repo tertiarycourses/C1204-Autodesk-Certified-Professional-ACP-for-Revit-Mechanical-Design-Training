@@ -1,8 +1,14 @@
 # Compositing and Visual Effects with After Effects
 
-Course code: **TGS-2026065048**  
-TSC: **Video Editing · MED-MPN-4005-1.1**  
-Duration: **2 days · 16 training hours**
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2026065048` |
+| Programme | WSQ |
+| Duration | 2 days / 16 hours |
+| TSC | Video Editing · MED-MPN-4005-1.1 |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-compositing-and-visual-effects-with-after-effects.html) |
+| Funding | Up to 70% course fee funding: 50% baseline for Singapore Citizens and PRs aged 21+, up to 70% for Singapore Citizens aged 40+ (MCES) and SME-sponsored employees. Eligibility and terms apply; see the course page for current fees. |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
 
 This repository contains the learner-facing courseware and ten progressive Adobe After Effects labs for Tertiary Infotech Academy Pte Ltd.
 
